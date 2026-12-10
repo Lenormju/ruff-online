@@ -502,5 +502,11 @@
     "wasmUrl": "https://cdn.jsdelivr.net/npm/@astral-sh/ruff-wasm-web@0.17.6/ruff_wasm.js",
     "rulesPath": "versions/0.17.6/rules.json",
     "releaseDate": "2026-11-19"
+  },
+  {
+    "version": "0.17.7",
+    "wasmUrl": "https://cdn.jsdelivr.net/npm/@astral-sh/ruff-wasm-web@0.17.7/ruff_wasm.js",
+    "rulesPath": "versions/0.17.7/rules.json",
+    "releaseDate": "2026-12-10"
   }
 ]
